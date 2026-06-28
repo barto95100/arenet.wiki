@@ -1,5 +1,7 @@
 # Country Block
 
+**🌐 English** · [Français](Country-Block-FR)
+
 Per-route geographic filtering using the embedded **MaxMind GeoLite2-Country** database. Allow-list or deny-list any combination of ISO 3166 country codes for any route.
 
 Use when : your homelab's intended audience is geographically bounded (e.g. France-only family services) and you want to drop traffic from outside the bubble before it ever reaches the WAF or your backend.

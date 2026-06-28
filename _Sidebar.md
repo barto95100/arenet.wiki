@@ -4,14 +4,14 @@
 ## Get started / Démarrer
 - [Home](Home) · [Accueil](Home-FR)
 - [Installation](Installation) · [Installation 🇫🇷](Installation-FR)
-- [Routes](Routes)
-- [Topology](Topology)
+- [Routes](Routes) · [Routes 🇫🇷](Routes-FR)
+- [Topology](Topology) · [Topology 🇫🇷](Topology-FR)
 
 ## Security / Sécurité
-- [WAF](WAF)
-- [CrowdSec](CrowdSec)
-- [Country Block](Country-Block)
-- [Rate Limit](Rate-Limit)
+- [WAF](WAF) · [WAF 🇫🇷](WAF-FR)
+- [CrowdSec](CrowdSec) · [CrowdSec 🇫🇷](CrowdSec-FR)
+- [Country Block](Country-Block) · [Country Block 🇫🇷](Country-Block-FR)
+- [Rate Limit](Rate-Limit) · [Rate Limit 🇫🇷](Rate-Limit-FR)
 - [OIDC SSO](OIDC-SSO)
 
 ## Operations / Opérations
