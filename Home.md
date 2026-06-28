@@ -1,5 +1,7 @@
 # Arenet Wiki
 
+**🌐 English** · [Français](Home-FR)
+
 Welcome. This wiki is the **how-to** companion to the [README](https://github.com/barto95100/arenet/blob/main/README.md) — task-oriented guides for every feature, written for the operator running Arenet on their homelab.
 
 If you're new : start with [Installation](Installation), then follow [Routes](Routes) to get your first proxied host live. Everything else is feature-by-feature reference.

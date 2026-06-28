@@ -1,5 +1,7 @@
 # Installation
 
+**🌐 English** · [Français](Installation-FR)
+
 Two supported install paths : **Docker** (recommended for most homelabs) and **native systemd** on Linux. Pick one — both end at the same place : a running Arenet instance with the admin UI accessible on `:8001` and the public listener on `:80` + `:443`.
 
 This page is the condensed guide. For per-OS details, see the [docs/install/](https://github.com/barto95100/arenet/tree/main/docs/install) folder in the main repo.
