@@ -12,12 +12,12 @@
 - [CrowdSec](CrowdSec) · [CrowdSec 🇫🇷](CrowdSec-FR)
 - [Country Block](Country-Block) · [Country Block 🇫🇷](Country-Block-FR)
 - [Rate Limit](Rate-Limit) · [Rate Limit 🇫🇷](Rate-Limit-FR)
-- [OIDC SSO](OIDC-SSO)
+- [OIDC SSO](OIDC-SSO) · [OIDC SSO 🇫🇷](OIDC-SSO-FR)
 
 ## Operations / Opérations
-- [Backup & Restore](Backup-Restore)
-- [Alerting](Alerting)
-- [Custom Error Pages](Custom-Error-Pages)
+- [Backup & Restore](Backup-Restore) · [Backup & Restore 🇫🇷](Backup-Restore-FR)
+- [Alerting](Alerting) · [Alerting 🇫🇷](Alerting-FR)
+- [Custom Error Pages](Custom-Error-Pages) · [Custom Error Pages 🇫🇷](Custom-Error-Pages-FR)
 - [Troubleshooting](Troubleshooting)
 
 ---

@@ -1,5 +1,7 @@
 # Custom Error Pages
 
+**🌐 English** · [Français](Custom-Error-Pages-FR)
+
 Out of the box, Arenet serves **branded error pages** for the 8 standard HTTP error codes : 401, 403, 404, 429, 500, 502, 503, 504. The default templates are minimal dark-themed pages with the request method/URI/UUID + a "powered by Arenet" footer.
 
 You can override these with your own HTML per-template or per-route. Step R (Phase 2).
