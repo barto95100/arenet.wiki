@@ -18,7 +18,7 @@
 - [Backup & Restore](Backup-Restore) · [Backup & Restore 🇫🇷](Backup-Restore-FR)
 - [Alerting](Alerting) · [Alerting 🇫🇷](Alerting-FR)
 - [Custom Error Pages](Custom-Error-Pages) · [Custom Error Pages 🇫🇷](Custom-Error-Pages-FR)
-- [Troubleshooting](Troubleshooting)
+- [Troubleshooting](Troubleshooting) · [Troubleshooting 🇫🇷](Troubleshooting-FR)
 
 ---
 
