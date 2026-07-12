@@ -16,7 +16,7 @@ Cette page est le guide condensé. Pour les détails par OS, voir le dossier [do
 | DNS public pointant sur le host | Pour que le challenge ACME HTTP-01 fonctionne pour l'auto-HTTPS |
 | TCP/80 + TCP/443 ouverts en inbound | Redirect HTTP-to-HTTPS + serving HTTPS |
 | **UDP/443 ouvert en inbound** | HTTP/3 sur QUIC ([voir doc HTTP/3](https://github.com/barto95100/arenet/blob/main/docs/operations/http3.md)) |
-| Optionnel : creds API DNS provider | Challenge DNS-01 pour les certs wildcard (OVH supporté actuellement) |
+| Optionnel : creds API DNS provider | Challenge DNS-01 pour les certs wildcard — configure un ou plusieurs comptes OVH, voir [DNS Providers](DNS-Providers-FR) |
 
 Cible hardware : 2 vCPU + 1 Go RAM est confortable pour 50 routes. Le WAF Coraza est le plus gros consommateur — désactive-le par route sur les hosts low-resource si nécessaire (voir [WAF](WAF-FR)).
 
