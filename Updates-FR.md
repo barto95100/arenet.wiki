@@ -68,16 +68,18 @@ Le volume `arenet-data` porte tes données à travers le remplacement. Garde le 
 Télécharge le nouveau binaire de release, vérifie son checksum, remplace-le, redémarre :
 
 ```bash
-VERSION=v2.12.3
 ARCH=linux-amd64        # ou linux-arm64
 
 cd /tmp
 
-# Télécharge le binaire SOUS SON NOM DE RELEASE + le manifeste de checksums.
-# Le nom doit correspondre à l'entrée dans checksums.txt (arenet-linux-amd64)
-# pour que `sha256sum -c` retrouve le fichier.
-curl -L -o "arenet-${ARCH}" "https://github.com/barto95100/arenet/releases/download/${VERSION}/arenet-${ARCH}"
-curl -L -o checksums.txt "https://github.com/barto95100/arenet/releases/download/${VERSION}/checksums.txt"
+# Télécharge le DERNIER binaire stable + son manifeste de checksums.
+# L'URL /releases/latest/download/ redirige toujours vers la release
+# stable la plus récente — aucun numéro de version à maintenir. Le
+# fichier est enregistré sous son nom de release (arenet-linux-amd64)
+# pour correspondre à l'entrée dans checksums.txt et que `sha256sum -c`
+# le retrouve.
+curl -L -o "arenet-${ARCH}" "https://github.com/barto95100/arenet/releases/latest/download/arenet-${ARCH}"
+curl -L -o checksums.txt "https://github.com/barto95100/arenet/releases/latest/download/checksums.txt"
 
 # Vérifie l'intégrité (la release publie un manifeste sha256). À lancer
 # dans le même dossier que le fichier téléchargé.

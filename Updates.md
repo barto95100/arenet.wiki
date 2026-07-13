@@ -68,16 +68,17 @@ The `arenet-data` volume carries your data across the replace. Keep the **same `
 Download the new release binary, verify its checksum, swap it in, restart:
 
 ```bash
-VERSION=v2.12.3
 ARCH=linux-amd64        # or linux-arm64
 
 cd /tmp
 
-# Download the binary UNDER ITS RELEASE NAME + the checksums manifest.
-# The name must match the entry in checksums.txt (arenet-linux-amd64)
-# so `sha256sum -c` can find the file.
-curl -L -o "arenet-${ARCH}" "https://github.com/barto95100/arenet/releases/download/${VERSION}/arenet-${ARCH}"
-curl -L -o checksums.txt "https://github.com/barto95100/arenet/releases/download/${VERSION}/checksums.txt"
+# Download the LATEST stable binary + its checksums manifest. The
+# /releases/latest/download/ URL always redirects to the newest stable
+# release — no version number to keep up to date. The file is saved
+# under its release name (arenet-linux-amd64) so it matches the entry
+# in checksums.txt and `sha256sum -c` can find it.
+curl -L -o "arenet-${ARCH}" "https://github.com/barto95100/arenet/releases/latest/download/arenet-${ARCH}"
+curl -L -o checksums.txt "https://github.com/barto95100/arenet/releases/latest/download/checksums.txt"
 
 # Verify integrity (the release publishes a sha256 manifest). Run this
 # in the same dir as the downloaded file.
