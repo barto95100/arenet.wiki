@@ -13,6 +13,7 @@ Si tu débutes : commence par [Installation](Installation-FR), puis suis [Routes
 ### Démarrer
 - **[Installation](Installation-FR)** — Docker, systemd natif, wizard de premier boot
 - **[Routes](Routes-FR)** — ta première route de reverse proxy, TLS, upstreams, alias
+- **[DNS Providers](DNS-Providers-FR)** — config OVH multi-comptes pour les certificats wildcard (DNS-01)
 - **[Topology](Topology-FR)** — dashboard live avec visualisation de trafic en temps réel
 
 ### Stack sécurité
@@ -23,6 +24,7 @@ Si tu débutes : commence par [Installation](Installation-FR), puis suis [Routes
 - **[SSO OIDC](OIDC-SSO-FR)** — intégration authentik / Keycloak / Authelia + RBAC
 
 ### Opérations
+- **[Mettre à jour Arenet](Updates-FR)** — workflow de mise à niveau manuelle (Docker + binaire), rollback, notes de sécurité
 - **[Backup & Restore](Backup-Restore-FR)** — export config complète, import avec résolution sentinel, disaster recovery
 - **[Alerting](Alerting-FR)** — channels, règles threshold + state, Discord/email/webhook
 - **[Custom Error Pages](Custom-Error-Pages-FR)** — templates HTML par route avec placeholders Caddy
@@ -57,7 +59,7 @@ Si tu trouves un trou ou veux contribuer à une page, [ouvre une issue](https://
 
 ## Couverture des versions
 
-Ce wiki suit **Arenet v2.9.x** (la ligne de release stable courante). Les versions plus anciennes peuvent différer en surface de feature ; consulte les [release notes](https://github.com/barto95100/arenet/releases) en cas de doute.
+Ce wiki suit **Arenet v2.12.x** (la ligne de release stable courante). Les versions plus anciennes peuvent différer en surface de feature ; consulte les [release notes](https://github.com/barto95100/arenet/releases) en cas de doute.
 
 ## Où vivent les choses (cheat sheet)
 
@@ -65,6 +67,7 @@ Ce wiki suit **Arenet v2.9.x** (la ligne de release stable courante). Les versio
 | ------- | --------- | ---------- | -------- |
 | Routes | `/routes` | `/api/v1/routes` | BoltDB bucket `routes` |
 | Certificats | `/certs` | `/api/v1/certificates` | Caddy storage + cert tracker |
+| DNS providers | `/settings` (DNS Providers) | `/api/v1/settings/dns-providers` | BoltDB `dns_providers` bucket |
 | Événements WAF | `/security` | `/api/v1/security/events` | SQLite table `waf_event` |
 | Événements cert | `/logs` (badge CERT) | `/api/v1/observability/cert-events` | SQLite table `cert_event` |
 | Audit log | `/audit` | `/api/v1/audit/events` | BoltDB bucket `audit` |
