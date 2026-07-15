@@ -1,7 +1,5 @@
 # Routes
 
-**🌐 English** · [Français](Routes-FR)
-
 A **route** in Arenet maps an inbound `host` (FQDN) to one or more `upstreams` (backends). Every route also carries TLS, WAF, auth, rate-limit, country-block, and health-check configuration.
 
 This page covers the route lifecycle : create, configure, alias, debug.

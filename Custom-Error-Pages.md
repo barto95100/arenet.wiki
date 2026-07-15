@@ -1,7 +1,5 @@
 # Custom Error Pages
 
-**🌐 English** · [Français](Custom-Error-Pages-FR)
-
 Out of the box, Arenet serves **branded error pages** for the 8 standard HTTP error codes : 401, 403, 404, 429, 500, 502, 503, 504. The default templates are minimal dark-themed pages with the request method/URI/UUID + a "powered by Arenet" footer.
 
 You can override these with your own HTML per-template or per-route. Step R (Phase 2).
@@ -173,6 +171,45 @@ Without the flag the catch-all served plain text "Not Found - no route configure
 ## "Inspect built-in default"
 
 In the templates list page, the built-in default appears as a row marked **Built-in** (read-only). Click **Aperçu** to open the editor in read-only mode and inspect the default templates side-by-side ; click **Dupliquer** to create an editable copy as a starting point for your own template.
+
+---
+
+## Ready-made example templates
+
+Arenet ships a set of **branded, drop-in example pages** — one polished dark-themed HTML page per supported status code (401, 403, 404, 429, 500, 502, 503, 504). They use only the placeholders Caddy substitutes at serve time, contain no JavaScript, and pass the sanitizer unchanged (verified). Use them as a starting point instead of writing a template from scratch.
+
+### 📁 Get the files
+
+All templates live in the repo, in both languages:
+
+**➡️ [`docs/mocks/error-pages/`](https://github.com/barto95100/arenet/tree/main/docs/mocks/error-pages)** — browse the folder
+
+| Status | English | French |
+| ------ | ------- | ------ |
+| 401 Unauthorized | [en/401.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/en/401.html) | [fr/401.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/fr/401.html) |
+| 403 Forbidden | [en/403.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/en/403.html) | [fr/403.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/fr/403.html) |
+| 404 Not Found | [en/404.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/en/404.html) | [fr/404.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/fr/404.html) |
+| 429 Too Many Requests | [en/429.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/en/429.html) | [fr/429.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/fr/429.html) |
+| 500 Internal Server Error | [en/500.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/en/500.html) | [fr/500.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/fr/500.html) |
+| 502 Bad Gateway | [en/502.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/en/502.html) | [fr/502.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/fr/502.html) |
+| 503 Service Unavailable | [en/503.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/en/503.html) | [fr/503.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/fr/503.html) |
+| 504 Gateway Timeout | [en/504.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/en/504.html) | [fr/504.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/fr/504.html) |
+
+There's also a visual catalog of all 8 pages: [en/error-pages-overview.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/en/error-pages-overview.html) · [fr/error-pages-overview.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/fr/error-pages-overview.html) (open the raw file in a browser to preview it).
+
+> Tip: on a file page, click the **Raw** button (or **Copy raw file**) to grab the full HTML, or **Download raw file** to save it.
+
+### How to use one
+
+1. Open the file for the status code you want (e.g. [en/404.html](https://github.com/barto95100/arenet/blob/main/docs/mocks/error-pages/en/404.html)) and copy its full HTML (use the **Raw** view).
+2. Sidebar → **Settings** → **Error Pages** → **+ New template** (or edit an existing one).
+3. Paste the HTML into the tab for that status code (the `404` tab for `404.html`, etc.).
+4. Repeat for each code you want branded, then **Save**.
+5. Attach the template to a route (see [Routes](Routes)), or tick **catch-all default** to brand un-routed hosts too.
+
+The placeholders inside these pages (`{http.error.id}`, `{http.request.uuid}`, `{http.request.method}`, `{http.request.uri.path}`, `{http.request.host}`, `{http.request.remote.host}`, `{http.reverse_proxy.status_code}` on 502/503/504, and `{time.now.year}` in the footer) are filled in by Caddy at serve time — no extra configuration needed.
+
+> These are **examples**, not the built-in defaults. Arenet's own built-in fallback pages (served when no template is configured) are the minimal ones defined in `internal/caddymgr/error_pages.go`. Copy an example into a template to opt into the richer branding.
 
 ---
 
